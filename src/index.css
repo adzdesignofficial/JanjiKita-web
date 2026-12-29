@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-system, system-ui, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, sans-serif;
+
+  /* JanjiKita design tokens — adapted from the Ridgeline Studio reference */
+  --color-pine-600: #1b7a5a;
+  --color-pine-700: #176a4e;
+  --color-pine-800: #10533d;
+  --color-pine-900: #0c4433;
+  --color-mint-100: #dcefe4;
+  --color-mint-200: #cfe6da;
+  --color-mist: #f4f6f4;
+  --color-paper: #fcfcfb;
+  --color-ink: #142a21;
+  --color-ink-soft: #5c6f66;
+  --color-gold: #e9a13b;
+  --color-line: #e3e8e4;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
